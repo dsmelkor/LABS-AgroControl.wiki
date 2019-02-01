@@ -75,4 +75,4 @@ The sensor has 3 wires:
 ***
 
 
-### [pagina de configuración BLINK](https://github.com/desarrollo-sandiego/LABS-AgroControl/wiki/Software-BlinkAPP)
+### [pagina de configuración BLINK](https://github.com/dsmelkor/LABS-AgroControl/wiki/Software-BlinkAPP)
